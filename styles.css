@@ -1,1 +1,0 @@
-body{font-family:Arial,sans-serif;margin:0;line-height:1.6}header{background:#0F766E;color:#fff;padding:2rem;text-align:center}main{max-width:1100px;margin:auto;padding:1rem}form{display:flex;flex-direction:column;gap:10px}input,textarea,button{padding:10px}@media(max-width:768px){body{font-size:16px}}
